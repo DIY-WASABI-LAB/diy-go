@@ -1,0 +1,3 @@
+# diy-go
+
+Initializing repository...
